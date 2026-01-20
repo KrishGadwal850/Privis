@@ -1,0 +1,8 @@
+__pycache__/
+user_photos/*.jpg
+virtualenv/
+*.tflite
+*.task
+*.onnx
+*.npy
+*.wav
