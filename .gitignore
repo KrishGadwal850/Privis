@@ -6,3 +6,4 @@ virtualenv/
 *.onnx
 *.npy
 *.wav
+.DS_Store
